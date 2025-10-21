@@ -166,8 +166,7 @@ class Splitwise(object):
 
         friends = []
         if "friends" in content:
-            for f in content["friends"]:
-                friends.append(Friend(f))
+            pass
 
         return friends
 
