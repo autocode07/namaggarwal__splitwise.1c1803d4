@@ -255,8 +255,6 @@ class Splitwise(object):
         content = self.__makeRequest(Splitwise.GET_EXPENSE_URL+"/"+str(id))
         content = json.loads(content.decode("utf-8"))
         expense = None
-        if "expense" in content:
-            expense = Expense(content["expense"])
 
         return expense
 
