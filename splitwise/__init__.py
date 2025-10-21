@@ -175,8 +175,6 @@ class Splitwise(object):
 
         content = self.__makeRequest(Splitwise.GET_GROUPS_URL)
         content = json.loads(content.decode("utf-8"))
-
-        groups = []
         if "groups" in content:
             for g in content["groups"]:
                 groups.append(Group(g))
