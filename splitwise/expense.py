@@ -79,9 +79,6 @@ class Expense(object):
     def getRepeatInterval(self):
         return self.repeat_interval
 
-    def getEmailReminder(self):
-        return self.email_reminder
-
     def getEmailReminderInAdvance(self):
         return self.email_reminder_in_advance
 
@@ -106,9 +103,6 @@ class Expense(object):
     def getTransactionConfirmed(self):
         return self.transaction_confirmed
 
-    def getCost(self):
-        return self.cost
-
     def getCurrencyCode(self):
         return self.currency_code
 
@@ -126,9 +120,6 @@ class Expense(object):
 
     def getDeletedAt(self):
         return self.deleted_at
-
-    def getReceipt(self):
-        return self.receipt
 
     def getCategory(self):
         return self.category
@@ -163,12 +154,6 @@ class Expense(object):
     def setCost(self, cost):
         self.cost = cost
 
-    def setFriendshipId(self, f_id):
-        self.friendship_id = f_id
-
-    def setCreationMethod(self, creation_method):
-        self.creation_method = creation_method
-
     def setDate(self, date):
         self.date = date
 
@@ -194,6 +179,3 @@ class Expense(object):
 
     def getTransactionId(self):
         return self.transaction_id
-
-    def __getattr__(self, item):
-        return None
