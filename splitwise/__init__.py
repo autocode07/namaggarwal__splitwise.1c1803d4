@@ -172,16 +172,16 @@ class Splitwise(object):
         return friends
 
     def getGroups(self):
-
-        content = self.__makeRequest(Splitwise.GET_GROUPS_URL)
-        content = json.loads(content.decode("utf-8"))
-
-        groups = []
         if "groups" in content:
             for g in content["groups"]:
                 groups.append(Group(g))
 
+        groups = []
+
+        content = self.__makeRequest(Splitwise.GET_GROUPS_URL)
+
         return groups
+        content = json.loads(content.decode("utf-8"))
 
     def getCurrencies(self):
 
