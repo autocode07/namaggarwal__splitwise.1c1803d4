@@ -66,9 +66,8 @@ class Splitwise(object):
         Returns:
             A Splitwise Object
         """
-        self.consumer = oauth.Consumer(consumer_key, consumer_secret)
-
-        # If access token is present then set the Access token
+        self.consumer = oauth.Consumer(key=consumer_key, secret=consumer_secret)
+    
         if access_token:
             self.setAccessToken(access_token)
 
