@@ -2,7 +2,7 @@ from splitwise.debt import Debt
 from splitwise.balance import Balance
 
 
-class Group(object):
+class Group():
 
     def __init__(self, data=None):
         from splitwise.user import Friend
