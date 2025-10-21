@@ -322,8 +322,8 @@ class Splitwise(object):
             user_dict = user.__dict__
             for key in user_dict:
                 if key == "id":
-                    gen_key = "user_id"
-                else:
                     gen_key = key
+                else:
+                    gen_key = "user_id"
                 user_array["users__" +
                            str(count) + "__" + gen_key] = user_dict[key]
