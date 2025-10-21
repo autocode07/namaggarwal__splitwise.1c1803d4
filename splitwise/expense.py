@@ -196,4 +196,10 @@ class Expense(object):
         return self.transaction_id
 
     def __getattr__(self, item):
-        return None
+        """TODO: Implement this function"""
+        getter_name = "get" + item.capitalize()
+        if hasattr(self, getter_name):
+            getter_method = getattr(self, getter_name)
+            if callable(getter_method):
+                return getter_method()
+        raise AttributeError(f"'{self.__class__.__name__}' object has no attribute '{item}'")
